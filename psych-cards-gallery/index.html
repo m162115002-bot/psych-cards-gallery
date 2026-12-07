@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>溫潤米白編輯風｜心理學教學圖卡作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F4EE;
+      --card: #FDFBF7;
+      --linen: #EFEAE0;
+      --ink: #22201E;
+      --muted: #665F56;
+      --border: #DCD5C7;
+      --sage: #3D5A52;
+      --slate: #475C72;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans TC", "Inter", sans-serif;
+      line-height: 1.65;
+      padding: 48px 24px 72px;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--sage);
+      color: #FDFBF7;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .palette-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.12);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .work-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .work-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .work-title {
+      font-family: "Noto Serif TC", Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .work-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--sage);
+      background: var(--linen);
+      padding: 4px 12px;
+      border-radius: 6px;
+    }
+    .work-tag.slate { color: var(--slate); }
+    .work-img-wrap {
+      display: flex;
+      justify-content: center;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .work-img-wrap img {
+      max-width: 100%;
+      max-height: 680px;
+      width: auto;
+      height: auto;
+      border-radius: 4px;
+      cursor: zoom-in;
+    }
+    .work-desc {
+      margin-top: 14px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 26, 24, 0.88);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 999;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 92vh;
+      border-radius: 8px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">GEMINI API · 統一風格圖像專案</span>
+      <h1>溫潤米白編輯風｜心理學教學圖卡作品集</h1>
+      <p class="subtitle">透過固定風格指示（png_style.txt）與母版參考圖（style_ref.png）產出之跨尺寸、跨用途系列作品</p>
+      <div class="palette-bar">
+        <span class="swatch"><span class="dot" style="background:#F7F4EE"></span>霧面米白 #F7F4EE</span>
+        <span class="swatch"><span class="dot" style="background:#EFEAE0"></span>柔亞麻 #EFEAE0</span>
+        <span class="swatch"><span class="dot" style="background:#22201E"></span>炭墨黑 #22201E</span>
+        <span class="swatch"><span class="dot" style="background:#3D5A52"></span>鼠尾草綠 #3D5A52</span>
+        <span class="swatch"><span class="dot" style="background:#475C72"></span>灰藍岩色 #475C72</span>
+      </div>
+    </header>
+
+    <main class="gallery">
+      <article class="work-card">
+        <div class="work-meta">
+          <h2 class="work-title">01｜認知三角模型（Beck's Cognitive Triad）</h2>
+          <span class="work-tag">16:9 橫式 · 手機速查教學圖卡</span>
+        </div>
+        <div class="work-img-wrap">
+          <img src="images/01-cognitive-triad-16x9.png" alt="認知三角模型 16:9 教學圖卡" onclick="openLightbox(this.src)" />
+        </div>
+        <p class="work-desc">雙欄編輯版面，左側以等邊三角形箭頭呈現負向自我、世界與未來觀的惡性循環，右側以三段編號整理核心機制、臨床表現與介入方向。</p>
+      </article>
+
+      <article class="work-card">
+        <div class="work-meta">
+          <h2 class="work-title">02｜失眠認知行為治療（CBT-I）</h2>
+          <span class="work-tag">3:4 直式 · 課堂海報</span>
+        </div>
+        <div class="work-img-wrap">
+          <img src="images/02-cbti-poster-3x4.png" alt="失眠認知行為治療 3:4 直式海報" onclick="openLightbox(this.src)" />
+        </div>
+        <p class="work-desc">沿用相同紙感、字體層級與鼠尾草綠強調色，轉為直式海報構圖，結合極簡扁平睡眠插畫與四大核心介入步驟。</p>
+      </article>
+
+      <article class="work-card">
+        <div class="work-meta">
+          <h2 class="work-title">03｜壓力與自律神經（Autonomic Nervous System）</h2>
+          <span class="work-tag slate">4:3 橫式 · 概念插畫</span>
+        </div>
+        <div class="work-img-wrap">
+          <img src="images/03-autonomic-stress-4x3.png" alt="壓力與自律神經 4:3 概念插畫" onclick="openLightbox(this.src)" />
+        </div>
+        <p class="work-desc">依神經生理分類切換為灰藍岩色（#475C72）強調色，以對稱天平與雙向箭頭呈現交感與副交感神經的動態平衡。</p>
+      </article>
+    </main>
+
+    <footer>
+      心理學單頁教學圖卡專案 · 點擊圖片可放大檢視
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightbox-img" src="" alt="放大預覽" />
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+  </script>
+</body>
+</html>
